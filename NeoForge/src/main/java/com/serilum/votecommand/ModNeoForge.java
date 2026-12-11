@@ -1,7 +1,7 @@
 package com.serilum.votecommand;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.votecommand.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.votecommand.neoforge.events.NeoForgeCommandRegisterEvent;
 import com.serilum.votecommand.util.Reference;
